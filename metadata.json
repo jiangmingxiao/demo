@@ -1,0 +1,5 @@
+{
+  "name": "Mobile Order Entry System",
+  "description": "A responsive product selection interface with dynamic state changes based on quantity input, featuring multi-unit support and complex gift logic.",
+  "requestFramePermissions": []
+}
